@@ -29,3 +29,13 @@
 - [High-Level Design (HLD) Interview Notes](design-clean-code/hld_interview_notes.md)
 - [Low-Level Design (LLD) Interview Notes](design-clean-code/lld-interview-notes.md)
 
+### Basic DB Interviews
+- [Basic SQL](db/sql_revision_notes.md)
+- [Basic NoSQL & Timeseries](db/nosql_timeseries_notes.md)
+- [Basic Graph, Vectors & Others](db/graph_vector_other_db_notes.md)
+
+### Basic Linux Interviews
+- [Basic Linux](others/linux_revision_notes.md)
+
+
+
