@@ -438,3 +438,6 @@ Self-check questions:
 - [ ] Which memory is shared by threads of one block, and how do you declare it?
 
 Next steps once this is solid: shared-memory tiled matrix multiply, CUDA streams to overlap copies with compute, and profiling with Nsight Systems / Nsight Compute.
+
+## Reference 
+- https://brrrviz.com 
