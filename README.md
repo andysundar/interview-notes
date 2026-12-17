@@ -181,9 +181,9 @@ The landmark papers behind modern infrastructure: what each system solved, how i
 | Topic | Covers |
 |---|---|
 | [Google Systems Papers](12-systems-papers/google-systems-papers-notes.md) | GFS, Colossus, Chubby, Bigtable, Spanner (TrueTime), Borg, Zanzibar (zookies, ReBAC), Dapper, Monarch — architectures, trade-offs, open-source descendants, cross-paper patterns, interview Q&A, reading list |
+| [Companion Systems Papers](12-systems-papers/companion-systems-papers-notes.md) | MapReduce, Percolator, Dynamo (consistent hashing, sloppy quorums, vector clocks), Raft, Kafka, The Tail at Scale (hedged/tied requests) — leaderless vs consensus camps, cross-paper patterns, interview Q&A, reading list |
 
 ---
 
 ## Suggested next topics
-- Companion papers: Dynamo, Raft, Kafka, The Tail at Scale, MapReduce, Percolator
 - Staff leadership & behavioral stories
