@@ -98,6 +98,7 @@ Running many services reliably in production.
 | [Resilience Patterns](05-microservices-operations/resilience-patterns-system-design-notes.md) | Timeouts, retries, circuit breakers, bulkheads, load shedding, cascading failures, cells, chaos testing |
 | [Observability](05-microservices-operations/observability-system-design-notes.md) | Metrics, logs, traces, OpenTelemetry (.NET & Lambda), sampling, SLOs, burn-rate alerting |
 | [Observability at Organizational Scale](05-microservices-operations/observability-at-scale-organization-notes.md) | Operating model, telemetry standards, golden-path SDKs, Collector pipeline architecture, cost governance, SLO program, vendor migration, rollout plan |
+| [OpenTelemetry Deep Dive](05-microservices-operations/opentelemetry-deep-dive-notes.md) | Signals & data model, W3C context propagation, resources & semantic conventions, API vs SDK, .NET instrumentation, metrics (temporality, exemplars, cardinality), declarative config, OTLP, Collector architecture & deployment patterns, head vs tail sampling, OTTL redaction, Kubernetes Operator, Lambda, GenAI conventions, pipeline reliability, vendor migration, troubleshooting |
 | [Deployment & Release Engineering](05-microservices-operations/deployment-release-engineering-notes.md) | CI/CD, DORA metrics, rolling/blue-green/canary/rings, progressive delivery, feature flags, schema migrations, GitOps |
 | [Multi-Region & Disaster Recovery](05-microservices-operations/multi-region-disaster-recovery-notes.md) | Failure domains, RPO/RTO, DR strategies, cross-region data patterns, failover/failback, split brain, backups & ransomware, DR testing |
 
@@ -174,6 +175,7 @@ Running containers at scale: how the cluster works and how to operate workloads 
 |---|---|
 | [Kubernetes](11-k8s/k8s.md) | Architecture, reconciliation loop, networking (Services, EndpointSlices, Ingress vs Gateway API), workload types, ConfigMaps & Secrets (external vaults, config rollouts), probes, resources & QoS, storage, scheduling, autoscaling, rollouts, port-forward/exec/debug access, RBAC & NetworkPolicies, Helm/GitOps, troubleshooting, kubectl cheat sheet (architecture diagram in [`images/`](11-k8s/images/k8s-architecture.png)) |
 | [Kubernetes Complete](11-k8s/k8s-complete.md) | Kubernetes notes |
+| [Kubernetes Networking Deep Dive](11-k8s/k8s-networking-deep-dive.md) | Network model, Pod networking & CNI internals, overlay vs routing vs VPC-native, AKS/EKS/GKE CNI options, IP planning & dual-stack, EndpointSlices, kube-proxy modes (nftables, IPVS deprecation, eBPF), external traffic policies, topology-aware routing, CoreDNS, Gateway API v1.5/v1.6, egress, NetworkPolicy semantics, ClusterNetworkPolicy, sidecar vs ambient mesh, multi-cluster, scale limits, troubleshooting runbook, design scenarios |
 
 ## 12 · Systems Papers
 The landmark papers behind modern infrastructure: what each system solved, how it works, and what to reuse in designs.
