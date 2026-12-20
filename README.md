@@ -54,6 +54,7 @@ How bytes move between machines, from addressing up to application protocols.
 | [TLS](01-networking-fundamentals/tls-system-design-notes.md) | TLS 1.3 handshake, certificates & PKI, revocation, certificate automation, mTLS, termination patterns |
 | [HTTP/1.1 vs HTTP/2 vs HTTP/3](01-networking-fundamentals/http-versions-system-design-notes.md) | HTTP semantics (incl. QUERY), caching headers, multiplexing, head-of-line blocking, gRPC, security |
 | [DNS](01-networking-fundamentals/dns-system-design-notes.md) | Resolution, caching & TTLs, GeoDNS & traffic routing, cloud/Kubernetes DNS, DNSSEC, DoH/DoT |
+| [Network Simulation](https://protocol-explorer-alpha.vercel.app) | LEARN HOW THE INTERNET WORKS (External Link) |
 
 ## 02 · Traffic & Edge
 Getting requests to the right place quickly and safely.
