@@ -134,6 +134,7 @@ Preparing enterprise data for AI agents, grounding LLM answers, designing agenti
 | [AI-Ready Data & Vector Migration](08-ai-systems/ai-data-readiness-vector-migration-notes.md) | What to embed vs expose as tools, rows → documents, parsing & chunking, embeddings, vector DBs & ANN indexes, ACLs, backfill, CDC sync, re-embedding, MCP tools |
 | [RAG (Retrieval-Augmented Generation)](08-ai-systems/rag-retrieval-augmented-generation-notes.md) | Hybrid search, reranking, query rewriting, GraphRAG, agentic RAG, prompting & citations, evaluation, prompt injection, cost & latency |
 | [AI Agents & Multi-Agent Strategies](08-ai-systems/ai-agents-multi-agent-strategies-notes.md) | Workflows vs agents, agent loop & tool design, context engineering & memory, multi-agent topologies, MCP vs A2A, durable execution & human-in-the-loop, failure modes, agent security, evals, cost |
+| [Read Aman Chadha's notes on AI](https://aman.ai/) | If you are serious about AI must read it. |
 
 ### 08 · AI Systems › Inference › CUDA
 
